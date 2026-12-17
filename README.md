@@ -43,7 +43,7 @@ Estou cursando **Análise e Desenvolvimento de Sistemas na FACENS**. Meu desenvo
 
 | Projeto | Contexto | Descrição |
 | --- | --- | --- |
-| [gestor-financeiro-af](https://github.com/draikameta/gestor-financeiro-af) | Projeto acadêmico FACENS | Gestor financeiro full-stack com Angular, Node.js, Express e MongoDB, JWT e dashboard. |
+| [gestor-financeiro-af](https://github.com/draikameta/gestor-financeiro-af) | Projeto acadêmico FACENS | Gestor financeiro full-stack com Angular, Node.js, Express e MongoDB, CRUD, filtros e gráfico. |
 | [AulaSempre](https://github.com/draikameta/AulaSempre) | Projeto acadêmico FACENS · fork | Fork para portfólio/contribuição do repositório oficial da equipe, [brasil1812/AulaSempre](https://github.com/brasil1812/AulaSempre): plataforma educacional em Angular/TypeScript. |
 | [atividade-caixa-branca](https://github.com/draikameta/atividade-caixa-branca) | Projeto acadêmico FACENS | Testes caixa-branca em Java com JUnit, complexidade ciclomática e cobertura de código. |
 | [testes-caixa-cinza-supabase](https://github.com/draikameta/testes-caixa-cinza-supabase) | Projeto acadêmico FACENS | Testes caixa-cinza de API e banco de dados com Supabase, Postman e SQL. |
